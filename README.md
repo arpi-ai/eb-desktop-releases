@@ -1,5 +1,5 @@
 # eb-desktop-releases
-# eb-desktop-releases
+
 
 Public repository for ECG Buddy desktop app (Electron) release artifacts.
 
